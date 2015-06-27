@@ -5,6 +5,7 @@ This can be helpful diagnosing problems with .NET assemblies loading when:
 * An assembly cannot be found
 * The wrong assembly version loads
 * The assembly is loading from an unexpected path
+
 ## Log Location
 The log location is specified in the log enablement settings.
 ## Details
