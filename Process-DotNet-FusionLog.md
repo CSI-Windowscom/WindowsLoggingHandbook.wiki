@@ -21,4 +21,4 @@ The log location is specified in the log enablement settings.
 "LogResourceBinds"=-
 "LogPath"=-
 
-# More Information Links
+## More Information Links
