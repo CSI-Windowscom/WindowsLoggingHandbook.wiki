@@ -17,9 +17,9 @@ The log location is specified in the log enablement settings.
     "LogPath"="c:\\users\\public"
 ### Removal
 [HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Fusion]
-"ForceLog"=-
-"LogFailures"=-
-"LogResourceBinds"=-
-"LogPath"=-
+    "ForceLog"=-
+    "LogFailures"=-
+    "LogResourceBinds"=-
+    "LogPath"=-
 
 ## More Information Links
