@@ -11,7 +11,18 @@ The log location will be the TEMP folder of the USER ID that *first starts* msie
 ## Details
 ### Enablement
     #Windows-MSI-Enable.reg
+    REGEDIT4
+    [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\Installer]
+    "Debug"=dword:00000007
+    "Logging"="voicewarmup"
+    "DisableLoggingFromPackage"=dword:00000001
+
 ### Removal
     #Windows-MSI-Disable.reg
+    REGEDIT4
+    [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\Installer]
+    "Debug"=-
+    "Logging"=-
+    "DisableLoggingFromPackage"=-
 
 ## More Information Links
